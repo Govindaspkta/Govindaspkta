@@ -1,145 +1,310 @@
-<div align="center">
+ <div align="center">
 
-# Govinda Sapkota
+<a href="https://github.com/Govindaspkta">
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:172554,100:2563EB&height=220&section=header&text=Govinda%20Sapkota&fontSize=48&fontColor=FFFFFF&fontAlignY=38&desc=Python%20Backend%20Developer%20%7C%20Building%20Reliable%20Systems&descAlignY=58&descSize=16" width="100%" />
+</a>
 
-### Python Backend Developer · API & Data Systems · Quality Assurance
+### `Building APIs. Solving Problems. Engineering Better Systems.`
 
-*BCA Graduate from Madan Bhandari Memorial College (MBMC), Kathmandu — building reliable backend services, testing edge cases before release, and researching how developers learn and work.*
+[![Portfolio](https://img.shields.io/badge/🌐_Portfolio-Visit-2563EB?style=for-the-badge)](https://govinda-sapkota.com.np)
+[![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github)](https://github.com/Govindaspkta)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/govinda-sapkota-b278662b)
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=Python+Backend+Developer;Django+%7C+DRF+%7C+Flask;REST+API+Development+%26+Database+Design;Building+Practical+Software+Solutions" alt="Typing SVG" />
 
 <br/>
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-govinda--sapkota.com.np-111827?style=for-the-badge&logo=googlechrome&logoColor=F59E0B)](https://govinda-sapkota.com.np)
-[![GitHub](https://img.shields.io/badge/GitHub-Govindaspkta-111827?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Govindaspkta)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/govinda-sapkota-b278662b)
+![Profile Views](https://komarev.com/ghpvc/?username=Govindaspkta&style=flat-square&color=2563EB&label=PROFILE+VIEWS)
+![GitHub followers](https://img.shields.io/github/followers/Govindaspkta?style=flat-square&color=0EA5E9&label=FOLLOWERS)
 
 </div>
 
 ---
 
-## About Me
+## 👨‍💻 About Me
 
-I am a BCA graduate from **Madan Bhandari Memorial College (MBMC)** in Kathmandu, Nepal, focused primarily on **Python backend engineering**. I enjoy turning messy requirements into structured APIs, clean relational schemas, and dependable workflows that hold up under real usage.
+Hey! I'm **Govinda Sapkota**, a Python Backend Developer from Nepal 🇳🇵 and a BCA graduate from Madan Bhandari Memorial College (MBMC), Kathmandu.
 
-Alongside backend development, I bring a practical **QA and verification mindset**—checking user journeys, role permissions, API responses, mail flows, and edge cases so bugs get caught early with clear reproduction details rather than surprising users in production. Outside of code, I like sketching ideas, traveling, writing poetry, and following market trends.
+I enjoy transforming ideas into functional software, designing REST APIs, structuring databases, and building backend systems that are reliable, maintainable, and scalable.
+
+My development journey revolves around:
+
+- ⚙️ Building backend applications using Python, Django, DRF, and Flask.
+- 🔌 Designing RESTful APIs and implementing authentication and business logic.
+- 🗄️ Working with relational databases, ORM optimization, and Redis caching.
+- 🧪 Testing API workflows, permissions, integrations, and edge cases.
+- 🚀 Exploring system design, Docker, and modern backend architecture.
+
+Outside development, I enjoy sketching ideas, traveling, writing poetry, and following market trends.
+
+> I believe good software isn't just about making things work. It's about making them work reliably.
 
 ---
 
-## Core Stack & Tools
+## 🛠️ Tech Stack
 
 <div align="center">
 
-<a href="https://skillicons.dev">
-  <img src="https://skillicons.dev/icons?i=python,django,flask,postgres,redis,mysql,sqlite,react,docker,git,github,linux,postman,vscode&theme=dark&perline=7" alt="Core Stack Icons" />
+### Backend Development
+
+<img src="https://skillicons.dev/icons?i=python,django,flask,fastapi&theme=dark" />
+
+### Databases & Storage
+
+<img src="https://skillicons.dev/icons?i=postgres,mysql,sqlite,redis&theme=dark" />
+
+### Frontend & Development Tools
+
+<img src="https://skillicons.dev/icons?i=react,js,html,css,git,github,docker,linux,postman,vscode&theme=dark" />
+
+</div>
+
+<details>
+<summary><b>📚 Explore my technical toolkit</b></summary>
+
+| Category | Technologies |
+|---|---|
+| Languages | Python, JavaScript, SQL |
+| Backend | Django, Django REST Framework, Flask |
+| API Development | REST APIs, JWT Authentication |
+| Database | PostgreSQL, MySQL, SQLite |
+| Caching | Redis |
+| Frontend | React, HTML5, CSS3 |
+| Testing & Workflow | Postman, Mailpit, Plane |
+| Tools & Environment | Git, GitHub, Linux, Docker |
+| Exploring | FastAPI, System Design, Celery |
+
+</details>
+
+---
+
+## 🚀 Featured Projects
+
+*A selection of applications, platforms, and engineering work.*
+
+<table width="100%">
+<tr>
+<td width="50%" valign="top">
+
+<h3>🎓 What After Plus 2</h3>
+
+<img src="https://img.shields.io/badge/CAREER-EDUCATION-2563EB?style=flat-square" />
+
+A platform designed to help students explore academic opportunities and make informed decisions about what to pursue after completing +2.
+
+**Tech:** Django · React · REST APIs
+
+<a href="https://afterplus2.vercel.app/"><b>🌐 Live Platform ↗</b></a>
+
+</td>
+<td width="50%" valign="top">
+
+<h3>🏛️ Hamro Awaj</h3>
+
+<img src="https://img.shields.io/badge/CIVIC-TECH-16A34A?style=flat-square" />
+
+Civic complaint management platform focused on transparent complaint submission, verification, departmental workflows, and status tracking.
+
+**Tech:** Django · React · PostgreSQL · Redis
+
+<a href="https://complaint-mgmnt-sys.vercel.app/"><b>🌐 Live Demo ↗</b></a> · <a href="https://github.com/Govindaspkta/complaint-management-system"><b>Source ↗</b></a>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<h3>💼 Enterprise CRM</h3>
+
+<img src="https://img.shields.io/badge/BUSINESS-SOFTWARE-7C3AED?style=flat-square" />
+
+CRM platform developed during backend internship work, involving role-based access, lead management, and relational database operations.
+
+**Tech:** Django · DRF · React · PostgreSQL
+
+<a href="https://crm.autonomoustechnology.net/"><b>🌐 Live Deployment ↗</b></a>
+
+</td>
+<td width="50%" valign="top">
+
+<h3>📈 Stock Prediction Portal</h3>
+
+<img src="https://img.shields.io/badge/DATA-MACHINE%20LEARNING-0891B2?style=flat-square" />
+
+Market forecasting application combining data processing, machine learning models, and interactive trend visualization.
+
+**Tech:** Python · Django · Pandas · Scikit-learn · React
+
+<a href="https://github.com/Govindaspkta/stock-prediction-portal"><b>📂 Repository ↗</b></a>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<h3>🧠 QuizMaster Engine</h3>
+
+<img src="https://img.shields.io/badge/REAL--TIME-APPLICATION-F59E0B?style=flat-square" />
+
+Competitive quiz platform with Redis-powered leaderboard and score handling alongside persistent PostgreSQL records.
+
+**Tech:** Flask · React · Redis · PostgreSQL
+
+<a href="https://github.com/Govindaspkta/Quiz-Master"><b>📂 Repository ↗</b></a>
+
+</td>
+<td width="50%" valign="top">
+
+<h3>✈️ Travel Booking Application</h3>
+
+<img src="https://img.shields.io/badge/FULL--STACK-WEB-0D9488?style=flat-square" />
+
+Tour and travel reservation application with destination browsing, user workflows, and booking management.
+
+**Tech:** Django · JavaScript · HTML · CSS · SQLite
+
+<a href="https://github.com/Govindaspkta/Travel-Booking-Application"><b>📂 Repository ↗</b></a>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<h3>💰 LoanLens</h3>
+
+<img src="https://img.shields.io/badge/DATA-ANALYTICS-DC2626?style=flat-square" />
+
+Loan evaluation and analytics project exploring applicant information, approval decisions, and financial indicators.
+
+**Tech:** Python · Django · Data Analytics
+
+<a href="https://github.com/Govindaspkta/loan_lens"><b>📂 Repository ↗</b></a>
+
+</td>
+<td width="50%" valign="top">
+
+<h3>📚 Bookstore Management</h3>
+
+<img src="https://img.shields.io/badge/DATABASE-MANAGEMENT-9333EA?style=flat-square" />
+
+Relational database application covering bookstore inventory, searching, and order management.
+
+**Tech:** PHP · MySQL
+
+<a href="https://github.com/Govindaspkta"><b>📂 Explore Repositories ↗</b></a>
+
+</td>
+</tr>
+</table>
+
+<div align="center">
+
+<a href="https://github.com/Govindaspkta?tab=repositories">
+<img src="https://img.shields.io/badge/EXPLORE-ALL%20PROJECTS-2563EB?style=for-the-badge&logo=github" />
 </a>
 
 </div>
 
-<br/>
-
-| Layer | Technologies |
-| :--- | :--- |
-| **Backend & APIs** | `Python` · `Django` · `Django REST Framework` · `Flask` · `REST APIs` |
-| **Databases & Caching** | `PostgreSQL` · `Redis` · `MySQL` · `SQLite` |
-| **Frontend & UI** | `React` · `JavaScript` · `HTML5` · `CSS3` |
-| **QA, Dev & Workflow** | `Git` · `GitHub` · `Docker` · `Linux` · `Postman` · `Mailpit` · `Plane` |
-
 ---
 
-## Featured Projects
+## 🔬 Research & Academic Interests
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>Enterprise CRM System</h3>
-      <p><strong>Django · DRF · React · PostgreSQL</strong></p>
-      <p>Production CRM platform engineered during backend internship work, featuring role-based access control, lead pipeline management, and PostgreSQL query optimization.</p>
-      <p><a href="https://crm.autonomoustechnology.net/"><strong>Live Deployment ↗</strong></a></p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>Hamro Awaj</h3>
-      <p><strong>Django · React · PostgreSQL · Redis</strong></p>
-      <p>Civic complaint and grievance management platform built for real-time issue tracking, status workflows, and Redis-cached read performance.</p>
-      <p><a href="https://complaint-mgmnt-sys.vercel.app/"><strong>Live Demo ↗</strong></a> · <a href="https://github.com/Govindaspkta/complaint-management-system"><strong>Repository ↗</strong></a></p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>Stock Prediction Portal</h3>
-      <p><strong>Python · Django · Pandas · Scikit-learn · React</strong></p>
-      <p>Market forecasting web application combining data processing pipelines and machine learning models with interactive trend visualizations.</p>
-      <p><a href="https://github.com/Govindaspkta/stock-prediction-portal"><strong>Repository ↗</strong></a></p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>QuizMaster Engine</h3>
-      <p><strong>Flask · React · Redis · PostgreSQL</strong></p>
-      <p>Interactive competitive quiz platform using Redis for fast leaderboard and score handling alongside PostgreSQL for persistent records.</p>
-      <p><a href="https://github.com/Govindaspkta/Quiz-Master"><strong>Repository ↗</strong></a></p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>Travel Booking App</h3>
-      <p><strong>Django · JavaScript · HTML/CSS · SQLite</strong></p>
-      <p>End-to-end tour and travel reservation web application with destination browsing, user flows, and booking management.</p>
-      <p><a href="https://github.com/Govindaspkta/Travel-Booking-Application"><strong>Repository ↗</strong></a></p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>Loan Lens &amp; Bookstore</h3>
-      <p><strong>Python · PHP · MySQL</strong></p>
-      <p>Loan evaluation software project (<code>loan_lens</code>) and a relational MySQL bookstore application covering inventory, search, and order flows.</p>
-      <p><a href="https://github.com/Govindaspkta/loan_lens"><strong>Loan Lens Repo ↗</strong></a> · <a href="https://github.com/Govindaspkta"><strong>All Repos ↗</strong></a></p>
-    </td>
-  </tr>
+<table width="100%">
+<tr>
+<td width="50%" valign="top">
+
+### 📖 Version Control System Adoption
+
+**Completed Research**
+
+UGC-funded mini-research under the Research Management Committee (RMC) at MBMC.
+
+- Studied version control system adoption among BCA students.
+- Research coverage across five BCA colleges in Kathmandu.
+
+</td>
+<td width="50%" valign="top">
+
+### 🤖 AI Dependency in Programming Education
+
+**Ongoing Research**
+
+Exploring how reliance on AI coding tools influences programming education among IT students at MBMC.
+
+- Problem-solving independence.
+- Debugging and analytical skills.
+- Learning retention and programming practices.
+
+</td>
+</tr>
 </table>
 
 ---
 
-## Technical Expertise &amp; Research
-
-- **Backend Architecture &amp; APIs:** Designing RESTful endpoints, structuring business logic cleanly, managing authentication/permissions, and optimizing relational queries in PostgreSQL and MySQL.
-- **Caching &amp; Reliability:** Applying Redis for caching and fast lookups, paired with thorough API and end-to-end verification using Postman, Mailpit, and Plane.
-- **Research — Adoption of Version Control Systems Among BCA Students *(Completed)*:** UGC-funded mini-research under the Research Management Committee (RMC) at Madan Bhandari Memorial College (MBMC) across 5 BCA colleges in Kathmandu.
-- **Research — AI Dependency in Learning Programming Among IT Students at MBMC *(Ongoing)*:** Investigating how reliance on AI coding tools affects problem-solving, debugging independence, and learning retention among IT students at MBMC.
-
----
-
-## GitHub Activity
+## 📊 GitHub Analytics
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=Govindaspkta&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="Govinda Sapkota GitHub Stats" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Govindaspkta&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Govindaspkta&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Govindaspkta&layout=compact&theme=tokyonight&hide_border=true" />
 
-<br/>
+<br/><br/>
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=Govindaspkta&theme=tokyonight&hide_border=true" alt="GitHub Contribution Streak" />
+<img width="75%" src="https://streak-stats.demolab.com?user=Govindaspkta&theme=tokyonight&hide_border=true" />
+
+<br/><br/>
+
+<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=Govindaspkta&theme=tokyo-night&hide_border=true&area=true" />
 
 </div>
 
-> *Note: Third-party GitHub stat/streak SVGs depend on external hosting availability; if any card ever fails to load, your pinned repositories and commit history below remain the source of truth.*
-
 ---
 
-## Currently Learning &amp; Exploring
-
-- **FastAPI:** Building modern, type-driven Python services and async APIs on top of my core Django and Flask background.
-- **System Design &amp; Containerized Workflows:** Deepening practical knowledge of service boundaries, caching strategies, and Dockerized local/deployment setups.
-- **Empirical Developer Research:** Continuing data collection and analysis for my ongoing study on AI dependency in programming education at MBMC.
-
----
-
-## Connect
-
-- **Portfolio:** [govinda-sapkota.com.np](https://govinda-sapkota.com.np)
-- **GitHub:** [github.com/Govindaspkta](https://github.com/Govindaspkta)
-- **LinkedIn:** [linkedin.com/in/govinda-sapkota-b278662b](https://www.linkedin.com/in/govinda-sapkota-b278662b)
-- **Email:** `[YOUR_EMAIL_ADDRESS]`
-
----
+## 🌱 Currently Exploring
 
 <div align="center">
 
-**Good backend systems earn trust quietly—fast responses, clean data, and fewer surprises when edge cases hit.**  
-Open to backend engineering and QA/API testing opportunities, collaborations, and thoughtful engineering conversations.
+| Area | What I'm Exploring |
+|:---|:---|
+| ⚡ FastAPI | Modern Python APIs and asynchronous development |
+| 🐳 Docker | Containerization and deployment workflows |
+| 🗄️ PostgreSQL | Query optimization and advanced ORM techniques |
+| ⚡ Redis | Caching strategies and performance optimization |
+| 🔄 Celery | Background jobs and asynchronous task processing |
+| 🏗️ System Design | Scalable backend architecture and design patterns |
+
+</div>
+
+---
+
+## 🤝 Let's Connect
+
+I'm always interested in discussing backend engineering, software development, research, and collaborative projects.
+
+<div align="center">
+
+<a href="https://govinda-sapkota.com.np">
+<img src="https://img.shields.io/badge/🌐_PERSONAL_PORTFOLIO-Visit-2563EB?style=for-the-badge" />
+</a>
+
+<a href="https://www.linkedin.com/in/govinda-sapkota-b278662b">
+<img src="https://img.shields.io/badge/LINKEDIN-Let's_Connect-0A66C2?style=for-the-badge&logo=linkedin" />
+</a>
+
+<a href="https://github.com/Govindaspkta">
+<img src="https://img.shields.io/badge/GITHUB-Follow_My_Work-181717?style=for-the-badge&logo=github" />
+</a>
+
+📧 **Email:** YOUR_EMAIL_ADDRESS
+
+<br/><br/>
+
+### 💭 A Little Engineering Philosophy
+
+*"Write code that solves today's problem, design systems that can handle tomorrow's challenges, and never stop learning."*
+
+<br/>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2563EB,50:172554,100:0F172A&height=120&section=footer" width="100%" />
 
 </div>
